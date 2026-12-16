@@ -10,5 +10,5 @@ Predictive maintenance classification on the AI4I 2020 Predictive Maintenance Da
 ## Setup
 1. Clone this repository and enter the project directory:
    ```bash
-   git clone <your-repo-url>
-   cd <your-repo-folder>
+   git clone https://github.com/abiram-ar/SIGAI_M01.git
+   cd SIGAI_M01
